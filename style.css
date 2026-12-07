@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --paper: #f3f0e8;
-  --ink: #16201b;
+  --paper: #f7f5f0;
+  --ink: #111318;
   --soft: #5b655f;
   --rule: #d5d0c3;
   --green: #2c7a5b;
@@ -36,8 +36,8 @@ a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-r
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.mark { display: inline-flex; align-items: center; gap: 0.6em; text-decoration: none; font-weight: 600; }
-.dot { width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--green); }
+.mark { display: block; }
+.mark img { display: block; height: 2.25rem; width: auto; }
 
 .hero { padding-block: clamp(3rem, 11vw, 8rem) clamp(2rem, 5vw, 3.5rem); }
 .kicker {
