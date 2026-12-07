@@ -15,15 +15,19 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/serif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="bar">
-  <a class="mark" href="/"><img src="logo.svg" width="123" height="36" alt="Vaurez"></a></header>
+  <a class="mark" href="/"><img src="logo.svg" width="123" height="36" alt="Vaurez"></a>
+  <p class="status label">In development</p>
+</header>
 
 <main>
   <section class="hero">
-    <p class="kicker">Discrete-event simulation</p>
+    <p class="label">Discrete-event simulation</p>
     <h1>Model it. Run it.<br><em>Watch it move.</em></h1>
     <p class="lede">Vaurez lets you build a model of a queueing system on a canvas or in Python, run repeatable experiments on it, and replay the run as real movement on a 2D floor.</p>
   </section>
@@ -53,8 +57,13 @@
 </main>
 
 <footer class="foot">
-  <p>Built on SimPy and checked against analytical queueing results.</p>
-  <p>In development.</p>
+  <div class="foot-in">
+    <img src="wordmark.svg" width="1037" height="290" alt="Vaurez">
+    <div class="foot-meta">
+      <p>Built on SimPy and checked against analytical queueing results.</p>
+      <p>&copy; 2026 Vaurez</p>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
